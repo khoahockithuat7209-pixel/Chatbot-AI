@@ -4,22 +4,497 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hệ Thống Học Tập AI</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            display: flex;
+            height: 100vh;
+            overflow: hidden;
+            background: white;
+        }
+
+        .sidebar {
+            width: 280px;
+            background: #1a1a1a;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .sidebar-header {
+            padding: 30px 20px;
+            border-bottom: 1px solid #333;
+        }
+
+        .sidebar-header h2 {
+            font-size: 1.5em;
+            margin-bottom: 5px;
+            font-weight: 700;
+        }
+
+        .sidebar-header p {
+            color: #888;
+            font-size: 0.9em;
+        }
+
+        .subject-list {
+            flex: 1;
+            overflow-y: auto;
+            padding: 20px 10px;
+        }
+
+        .subject-btn {
+            width: 100%;
+            padding: 15px 20px;
+            margin-bottom: 10px;
+            background: #2a2a2a;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-align: left;
+            font-weight: 500;
+        }
+
+        .subject-btn:hover {
+            background: #3a3a3a;
+            transform: translateX(5px);
+        }
+
+        .subject-btn.active {
+            background: #4a4a4a;
+        }
+
+        .sidebar-footer {
+            padding: 20px;
+            border-top: 1px solid #333;
+            text-align: center;
+            color: #666;
+            font-size: 0.85em;
+        }
+
+        .main-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            background: white;
+        }
+
+        .header {
+            padding: 25px 30px;
+            background: #f8f9fa;
+            border-bottom: 1px solid #e0e0e0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header h1 {
+            font-size: 1.8em;
+            color: #1a1a1a;
+            font-weight: 600;
+        }
+
+        .status-badge {
+            padding: 8px 16px;
+            background: #e0e0e0;
+            color: #666;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: 500;
+        }
+
+        .status-badge.has-data {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .status-badge.no-data {
+            background: #fff3cd;
+            color: #856404;
+        }
+
+        .chat-container {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+            overflow: hidden;
+        }
+
+        .chat-messages {
+            flex: 1;
+            overflow-y: auto;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .welcome-message {
+            text-align: center;
+            padding: 60px 20px;
+            color: #666;
+        }
+
+        .welcome-message h2 {
+            font-size: 2em;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .message {
+            margin-bottom: 20px;
+            animation: fadeIn 0.3s;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .message-user {
+            text-align: right;
+        }
+
+        .message-bubble {
+            display: inline-block;
+            padding: 12px 18px;
+            border-radius: 18px;
+            max-width: 70%;
+            word-wrap: break-word;
+            line-height: 1.6;
+            white-space: pre-wrap;
+        }
+
+        .message-user .message-bubble {
+            background: #1a1a1a;
+            color: white;
+        }
+
+        .message-ai .message-bubble {
+            background: #f0f0f0;
+            color: #1a1a1a;
+            text-align: left;
+        }
+
+        .message-ai .message-bubble code,
+        .message-ai .message-bubble pre {
+            background: #e8e8e8;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.95em;
+        }
+
+        .message-label {
+            font-size: 0.85em;
+            color: #666;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+
+        .chat-input-container {
+            display: flex;
+            gap: 10px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 12px;
+        }
+
+        .chat-input {
+            flex: 1;
+            padding: 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 1em;
+            font-family: inherit;
+            resize: none;
+            transition: border-color 0.3s;
+        }
+
+        .chat-input:focus {
+            outline: none;
+            border-color: #1a1a1a;
+        }
+
+        .chat-input:disabled {
+            background: #f5f5f5;
+            cursor: not-allowed;
+        }
+
+        .send-btn {
+            padding: 15px 30px;
+            background: #1a1a1a;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .send-btn:hover:not(:disabled) {
+            background: #333;
+            transform: translateY(-2px);
+        }
+
+        .send-btn:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+
+        .loading-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.7);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            z-index: 1000;
+        }
+
+        .loading-overlay.show {
+            display: flex;
+        }
+
+        .loading-spinner {
+            width: 50px;
+            height: 50px;
+            border: 5px solid #f3f3f3;
+            border-top: 5px solid white;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .loading-overlay p {
+            color: white;
+            margin-top: 20px;
+            font-size: 1.1em;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #888;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 60px;
+            height: 60px;
+            background: #1a1a1a;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            font-size: 1.5em;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+            z-index: 999;
+            transition: all 0.3s;
+        }
+
+        .mobile-menu-toggle:active {
+            transform: scale(0.95);
+        }
+
+        .mobile-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            z-index: 998;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                flex-direction: column;
+            }
+
+            .sidebar {
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 85%;
+                max-width: 320px;
+                height: 100vh;
+                transform: translateX(-100%);
+                z-index: 999;
+            }
+
+            .sidebar.active {
+                transform: translateX(0);
+            }
+
+            .sidebar-header {
+                padding: 20px 15px;
+            }
+
+            .sidebar-header h2 {
+                font-size: 1.3em;
+            }
+
+            .subject-list {
+                padding: 15px 10px;
+            }
+
+            .subject-btn {
+                padding: 14px 16px;
+                font-size: 0.95em;
+            }
+
+            .main-content {
+                width: 100%;
+                height: 100vh;
+            }
+
+            .header {
+                padding: 15px 20px;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+
+            .header h1 {
+                font-size: 1.3em;
+                width: 100%;
+            }
+
+            .status-badge {
+                padding: 6px 12px;
+                font-size: 0.8em;
+            }
+
+            .chat-container {
+                padding: 15px;
+            }
+
+            .chat-messages {
+                padding: 10px;
+                margin-bottom: 15px;
+            }
+
+            .welcome-message {
+                padding: 40px 15px;
+            }
+
+            .welcome-message h2 {
+                font-size: 1.5em;
+            }
+
+            .welcome-message p {
+                font-size: 0.9em;
+            }
+
+            .message-bubble {
+                max-width: 85%;
+                padding: 10px 14px;
+                font-size: 0.95em;
+            }
+
+            .chat-input-container {
+                flex-direction: column;
+                padding: 15px;
+                gap: 12px;
+            }
+
+            .chat-input {
+                padding: 12px;
+                font-size: 1em;
+                min-height: 80px;
+            }
+
+            .send-btn {
+                padding: 14px;
+                width: 100%;
+                font-size: 1em;
+            }
+
+            .mobile-menu-toggle {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            .mobile-overlay.active {
+                display: block;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .header h1 {
+                font-size: 1.1em;
+            }
+
+            .sidebar {
+                width: 90%;
+            }
+
+            .message-bubble {
+                max-width: 90%;
+                padding: 9px 12px;
+                font-size: 0.9em;
+            }
+
+            .chat-input {
+                font-size: 0.95em;
+                min-height: 70px;
+            }
+        }
+    </style>
 </head>
 <body>
-    <!-- Menu bên trái (màu đen) -->
-    <div class="sidebar">
+    <div class="mobile-overlay" id="mobile-overlay"></div>
+
+    <div class="sidebar" id="sidebar">
         <div class="sidebar-header">
             <h2>HỌC TẬP AI</h2>
             <p>Chọn môn học</p>
         </div>
         
         <div class="subject-list">
-            {% for key, subject in subjects.items() %}
-            <button class="subject-btn" data-subject="{{ key }}" style="border-left: 4px solid {{ subject.color }}">
-                {{ subject.name }}
-            </button>
-            {% endfor %}
+            <button class="subject-btn" data-subject="toan" style="border-left: 4px solid #4CAF50">Toán học</button>
+            <button class="subject-btn" data-subject="ly" style="border-left: 4px solid #2196F3">Vật lý</button>
+            <button class="subject-btn" data-subject="hoa" style="border-left: 4px solid #FF9800">Hóa học</button>
+            <button class="subject-btn" data-subject="sinh" style="border-left: 4px solid #8BC34A">Sinh học</button>
+            <button class="subject-btn" data-subject="van" style="border-left: 4px solid #E91E63">Ngữ văn</button>
+            <button class="subject-btn" data-subject="su" style="border-left: 4px solid #9C27B0">Lịch sử</button>
+            <button class="subject-btn" data-subject="dia" style="border-left: 4px solid #00BCD4">Địa lý</button>
+            <button class="subject-btn" data-subject="anh" style="border-left: 4px solid #F44336">Tiếng Anh</button>
         </div>
         
         <div class="sidebar-footer">
@@ -27,9 +502,7 @@
         </div>
     </div>
 
-    <!-- Nội dung chính (màu trắng) -->
     <div class="main-content">
-        <!-- Header -->
         <div class="header">
             <h1 id="subject-title">Chọn môn học để bắt đầu</h1>
             <div class="status">
@@ -37,16 +510,14 @@
             </div>
         </div>
 
-        <!-- Khu vực chat -->
         <div class="chat-container">
             <div id="chat-messages" class="chat-messages">
                 <div class="welcome-message">
                     <h2>Xin chào!</h2>
-                    <p>Vui lòng chọn môn học bên trái để bắt đầu học với AI</p>
+                    <p>Vui lòng chọn môn học để bắt đầu học với AI</p>
                 </div>
             </div>
 
-            <!-- Khung nhập câu hỏi -->
             <div class="chat-input-container">
                 <textarea 
                     id="question-input" 
@@ -60,12 +531,202 @@
         </div>
     </div>
 
-    <!-- Loading overlay -->
+    <button class="mobile-menu-toggle" id="mobile-menu-toggle">☰</button>
+
     <div id="loading-overlay" class="loading-overlay">
         <div class="loading-spinner"></div>
         <p>Đang xử lý...</p>
     </div>
 
-    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <script>
+        let currentSubject = null;
+
+        const subjectButtons = document.querySelectorAll('.subject-btn');
+        const subjectTitle = document.getElementById('subject-title');
+        const datasetStatus = document.getElementById('dataset-status');
+        const chatMessages = document.getElementById('chat-messages');
+        const questionInput = document.getElementById('question-input');
+        const sendBtn = document.getElementById('send-btn');
+        const loadingOverlay = document.getElementById('loading-overlay');
+        const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
+        const sidebar = document.getElementById('sidebar');
+        const mobileOverlay = document.getElementById('mobile-overlay');
+
+        document.addEventListener('DOMContentLoaded', function() {
+            subjectButtons.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    selectSubject(this.dataset.subject);
+                    closeMobileMenu();
+                });
+            });
+
+            sendBtn.addEventListener('click', sendQuestion);
+            
+            questionInput.addEventListener('keypress', function(e) {
+                if (e.key === 'Enter' && !e.shiftKey) {
+                    e.preventDefault();
+                    sendQuestion();
+                }
+            });
+
+            mobileMenuToggle.addEventListener('click', toggleMobileMenu);
+            mobileOverlay.addEventListener('click', closeMobileMenu);
+        });
+
+        function toggleMobileMenu() {
+            sidebar.classList.toggle('active');
+            mobileOverlay.classList.toggle('active');
+        }
+
+        function closeMobileMenu() {
+            sidebar.classList.remove('active');
+            mobileOverlay.classList.remove('active');
+        }
+
+        function selectSubject(subject) {
+            currentSubject = subject;
+            
+            subjectButtons.forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.dataset.subject === subject) {
+                    btn.classList.add('active');
+                }
+            });
+            
+            const subjectName = document.querySelector(`[data-subject="${subject}"]`).textContent;
+            subjectTitle.textContent = `Môn ${subjectName}`;
+            
+            questionInput.disabled = false;
+            sendBtn.disabled = false;
+            questionInput.focus();
+            
+            chatMessages.innerHTML = `
+                <div class="welcome-message">
+                    <h2>Môn ${subjectName}</h2>
+                    <p>Bạn có thể hỏi bất kỳ câu hỏi nào về ${subjectName}</p>
+                </div>
+            `;
+            
+            datasetStatus.textContent = 'Đã tải dữ liệu';
+            datasetStatus.className = 'status-badge has-data';
+        }
+
+        async function sendQuestion() {
+            const question = questionInput.value.trim();
+            
+            if (!question || !currentSubject) {
+                return;
+            }
+            
+            addMessage(question, 'user');
+            
+            questionInput.value = '';
+            
+            questionInput.disabled = true;
+            sendBtn.disabled = true;
+            showLoading(true);
+            
+            try {
+                const response = await fetch('/chat', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        subject: currentSubject,
+                        question: question
+                    })
+                });
+                
+                const data = await response.json();
+                
+                if (data.success) {
+                    addMessage(data.answer, 'ai');
+                    
+                    if (data.has_dataset) {
+                        datasetStatus.textContent = 'Trả lời từ dữ liệu';
+                        datasetStatus.className = 'status-badge has-data';
+                    } else {
+                        datasetStatus.textContent = 'Trả lời từ AI';
+                        datasetStatus.className = 'status-badge no-data';
+                    }
+                } else {
+                    addMessage(`Lỗi: ${data.error}`, 'error');
+                }
+                
+            } catch (error) {
+                addMessage(`Lỗi kết nối: ${error.message}`, 'error');
+            } finally {
+                questionInput.disabled = false;
+                sendBtn.disabled = false;
+                questionInput.focus();
+                showLoading(false);
+            }
+        }
+
+        function addMessage(text, type) {
+            const welcomeMsg = chatMessages.querySelector('.welcome-message');
+            if (welcomeMsg) {
+                welcomeMsg.remove();
+            }
+            
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `message message-${type}`;
+            
+            let label = '';
+            if (type === 'user') {
+                label = 'Bạn';
+            } else if (type === 'ai') {
+                label = 'AI';
+            } else if (type === 'error') {
+                label = 'Lỗi';
+            }
+            
+            messageDiv.innerHTML = `
+                <div class="message-label">${label}</div>
+                <div class="message-bubble">${formatMessage(text)}</div>
+            `;
+            
+            chatMessages.appendChild(messageDiv);
+            
+            if (typeof MathJax !== 'undefined' && type === 'ai') {
+                MathJax.typesetPromise([messageDiv]).catch((err) => console.log(err));
+            }
+            
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        function formatMessage(text) {
+            text = text.replace(/\*\*\*/g, '');
+            text = text.replace(/\*\*/g, '');
+            text = text.replace(/\*/g, '');
+            text = text.replace(/###/g, '');
+            text = text.replace(/##/g, '');
+            text = text.replace(/#/g, '');
+            
+            text = text.replace(/\^2/g, '²');
+            text = text.replace(/\^3/g, '³');
+            text = text.replace(/\^1/g, '¹');
+            
+            text = text.replace(/\*/g, '×');
+            text = text.replace(/\//g, '÷');
+            text = text.replace(/<=/g, '≤');
+            text = text.replace(/>=/g, '≥');
+            text = text.replace(/!=/g, '≠');
+            
+            text = text.replace(/\n\n/g, '<br><br>');
+            text = text.replace(/\n/g, '<br>');
+            
+            return text;
+        }
+
+        function showLoading(show) {
+            if (show) {
+                loadingOverlay.classList.add('show');
+            } else {
+                loadingOverlay.classList.remove('show');
+            }
+        }
+    </script>
 </body>
 </html>
