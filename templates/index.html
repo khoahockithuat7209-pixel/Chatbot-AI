@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hệ Thống Học Tập AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <!-- Menu bên trái (màu đen) -->
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <h2>HỌC TẬP AI</h2>
+            <p>Chọn môn học</p>
+        </div>
+        
+        <div class="subject-list">
+            {% for key, subject in subjects.items() %}
+            <button class="subject-btn" data-subject="{{ key }}" style="border-left: 4px solid {{ subject.color }}">
+                {{ subject.name }}
+            </button>
+            {% endfor %}
+        </div>
+        
+        <div class="sidebar-footer">
+            <p>Powered by Gemini AI</p>
+        </div>
+    </div>
+
+    <!-- Nội dung chính (màu trắng) -->
+    <div class="main-content">
+        <!-- Header -->
+        <div class="header">
+            <h1 id="subject-title">Chọn môn học để bắt đầu</h1>
+            <div class="status">
+                <span id="dataset-status" class="status-badge">Chưa chọn môn</span>
+            </div>
+        </div>
+
+        <!-- Khu vực chat -->
+        <div class="chat-container">
+            <div id="chat-messages" class="chat-messages">
+                <div class="welcome-message">
+                    <h2>Xin chào!</h2>
+                    <p>Vui lòng chọn môn học bên trái để bắt đầu học với AI</p>
+                </div>
+            </div>
+
+            <!-- Khung nhập câu hỏi -->
+            <div class="chat-input-container">
+                <textarea 
+                    id="question-input" 
+                    class="chat-input" 
+                    placeholder="Nhập câu hỏi của bạn..."
+                    rows="3"
+                    disabled
+                ></textarea>
+                <button id="send-btn" class="send-btn" disabled>Gửi câu hỏi</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading overlay -->
+    <div id="loading-overlay" class="loading-overlay">
+        <div class="loading-spinner"></div>
+        <p>Đang xử lý...</p>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

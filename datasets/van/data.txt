@@ -1,0 +1,168 @@
+# DỮ LIỆU MÔN NGỮ VĂN
+
+## NGỮ PHÁP
+
+### Từ loại
+- Danh từ: chỉ sự vật, hiện tượng (người, nhà, cây)
+- Động từ: chỉ hành động, trạng thái (đi, chạy, là, ở)
+- Tính từ: chỉ tính chất (đẹp, xấu, cao, thấp)
+- Đại từ: thay thế cho danh từ (tôi, bạn, họ, nó)
+- Số từ: chỉ số lượng (một, hai, ba, nhiều, ít)
+- Trạng từ: bổ nghĩa cho động từ, tính từ (rất, đã, sẽ)
+- Liên từ: nối các từ, cụm từ (và, hoặc, nhưng, mà)
+- Giới từ: chỉ quan hệ (ở, trên, trong, với, về)
+- Thán từ: biểu cảm (ôi, ồ, chao, ủa)
+
+### Câu
+- Câu đơn: 1 chủ ngữ + 1 vế ngữ
+- Câu ghép: nhiều vế có quan hệ ngang bằng
+- Câu phức: có vế chính và vế phụ
+- Câu đặc biệt: câu nghi vấn, cảm thán, mệnh lệnh
+
+### Thành phần câu
+- Chủ ngữ: người hoặc vật thực hiện hành động
+- Vị ngữ: hành động của chủ ngữ
+- Bổ ngữ: bổ sung cho vị ngữ
+- Định ngữ: bổ sung cho danh từ
+- Trạng ngữ: bổ sung về thời gian, địa điểm, cách thức
+
+## TU TỪ
+
+### So sánh
+- Dùng "như", "tựa", "tựa hồ", "giống"
+- Ví dụ: Má em đỏ như hoa hồng
+
+### Ẩn dụ
+- Nói về cái này qua cái khác
+- Không dùng từ so sánh
+- Ví dụ: Đôi mắt em là vầng trăng sáng
+
+### Nhân hóa
+- Cho sự vật hiện tượng tính chất con người
+- Ví dụ: Gió đang hát, cây đang múa
+
+### Hoán dụ
+- Lấy một bộ phận đại diện cho toàn bộ
+- Ví dụ: Vợ chồng son (chỉ mới cưới)
+
+### Phóng đại
+- Nói quá sự thật để nhấn mạnh
+- Ví dụ: Đói cả ruột, khát cả gan
+
+### Điệp từ
+- Lặp lại từ ngữ
+- Ví dụ: Xuân về, xuân lại về
+
+### Đối câu
+- Hai câu đối xứng về từ ngữ, ý nghĩa
+- Ví dụ: Đông về đông lại đi, Xuân về xuân lại lại
+
+## VĂN HỌC TRUNG ĐẠI
+
+### Văn học dân gian
+- Truyện cổ tích: Tấm Cám, Sọ Dừa, Thạch Sanh
+- Ca dao: thơ không ghi tên tác giả
+- Tục ngữ: kinh nghiệm sống
+- Truyền thuyết: giải thích nguồn gốc
+
+### Thơ Nôm
+- Nguyễn Trãi: Bình Ngô đại cáo
+- Nguyễn Bỉnh Khiêm: Sấm truyện, Bạch Vân am
+- Nguyễn Du: Truyện Kiều
+- Hồ Xuân Hương: thơ nổi tiếng về phong cảnh, phụ nữ
+
+### Truyện thơ Nôm
+- Truyện Kiều (Nguyễn Du): 3254 câu
+- Chinh phụ ngâm (Đặng Trần Côn, Đoàn Thị Điểm)
+- Cung oán ngâm khúc (Nguyễn Gia Thiều)
+
+## VĂN HỌC CẬN ĐẠI
+
+### Thơ mới
+- Xuất hiện đầu thế kỷ 20
+- Tự do về thể thơ, vần điệu
+- Tác giả: Nguyễn Bính, Huy Cận, Xuân Diệu
+
+### Truyện ngắn
+- Nam Cao: Chí Phèo, Lão Hạc, Đời thừa
+- Ngô Tất Tố: Tắt đèn
+- Vũ Trọng Phụng: Số đỏ, Dumb Luck
+
+### Tiểu thuyết
+- Tô Hoài: Dế Mèn phiêu lưu ký
+- Thạch Lam: Nhà mẹ Lê, Nắng trong vườn
+
+## VĂN HỌC HIỆN ĐẠI
+
+### Thơ kháng chiến
+- Tố Hữu: Việt Bắc, Từ ấy
+- Xuân Diệu: Gửi lại cho em
+- Chế Lan Viên: Tiếng hát con tàu
+
+### Văn xuôi kháng chiến
+- Nguyễn Tuân: Vang bóng một thời
+- Nguyên Ngọc: Chiếc lược ngà
+- Kim Lân: Vợ nhặt, Con chó xấu xí
+
+### Văn học đổi mới
+- Nguyễn Minh Châu: Chiếc thuyền ngoài xa
+- Nguyễn Huy Thiệp: Tướng về hưu
+- Bảo Ninh: Nỗi buồn chiến tranh
+
+## KỸ NĂNG VIẾT VĂN
+
+### Văn tự sự
+- Kể lại sự việc, câu chuyện
+- Yếu tố: nhân vật, sự việc, thời gian, không gian
+- Cách kể: kể theo thứ tự, kể xen kẽ, hồi tưởng
+
+### Văn miêu tả
+- Tả người, vật, cảnh
+- Chi tiết cụ thể, sống động
+- Dùng nhiều tính từ, động từ
+
+### Văn nghị luận
+- Trình bày quan điểm, lập luận
+- Cấu trúc: mở bài, thân bài, kết bài
+- Dẫn chứng, phân tích, chứng minh
+
+### Văn thuyết minh
+- Giải thích về sự vật, hiện tượng
+- Rõ ràng, chính xác, khách quan
+- Dùng số liệu, ví dụ cụ thể
+
+## PHÂN TÍCH TÁC PHẨM
+
+### Nội dung
+- Chủ đề: ý chính tác phẩm muốn truyền đạt
+- Đề tài: vấn đề cụ thể được đề cập
+- Nhân vật: tính cách, số phận, vai trò
+- Hoàn cảnh: bối cảnh xã hội, thời đại
+
+### Nghệ thuật
+- Kết cấu: cách sắp xếp tác phẩm
+- Ngôn ngữ: từ ngữ, câu văn, tu từ
+- Phong cách: cách diễn đạt riêng của tác giả
+- Giọng điệu: thiết tha, trữ tình, hài hước
+
+### Ý nghĩa
+- Giá trị nhận thức: hiểu biết về đời sống
+- Giá trị giáo dục: bài học đạo đức
+- Giá trị thẩm mỹ: cái đẹp trong tác phẩm
+
+## LÀM BÀI VĂN
+
+### Mở bài
+- Giới thiệu chủ đề
+- Đặt vấn đề
+- Ngắn gọn, hấp dẫn
+
+### Thân bài
+- Triển khai nội dung chính
+- Phân chia thành nhiều ý nhỏ
+- Dẫn chứng, phân tích cụ thể
+
+### Kết bài
+- Tóm tắt nội dung
+- Khẳng định lại ý kiến
+- Mở rộng vấn đề

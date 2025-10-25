@@ -1,0 +1,127 @@
+# DỮ LIỆU MÔN TIN HỌC
+
+## LẬP TRÌNH CƠ BẢN
+
+### Biến và kiểu dữ liệu
+- Số nguyên: int (Python), int (C++)
+- Số thực: float, double
+- Chuỗi: str (Python), string (C++)
+- Logic: bool (True/False)
+- Khai báo: ten_bien = gia_tri
+
+### Toán tử
+- Số học: +, -, *, /, //, %, **
+- So sánh: ==, !=, >, <, >=, <=
+- Logic: and, or, not
+- Gán: =, +=, -=, *=, /=
+
+### Cấu trúc điều kiện
+- If: nếu điều kiện đúng thì thực hiện
+- Else: nếu không thỏa điều kiện
+- Elif: điều kiện khác
+
+Ví dụ Python:
+if x > 0:
+    print("Dương")
+elif x < 0:
+    print("Âm")
+else:
+    print("Bằng 0")
+
+### Vòng lặp
+- For: lặp với số lần xác định
+- While: lặp khi điều kiện đúng
+- Break: thoát vòng lặp
+- Continue: bỏ qua lần lặp hiện tại
+
+Ví dụ:
+for i in range(10):
+    print(i)
+
+while x < 100:
+    x = x + 1
+
+## CẤU TRÚC DỮ LIỆU
+
+### Danh sách (List)
+- Lưu trữ nhiều phần tử
+- Có thể thay đổi
+- Truy cập qua chỉ số: list[0]
+- Thêm: append(), insert()
+- Xóa: remove(), pop()
+
+### Tuple
+- Giống list nhưng không thay đổi được
+- Nhanh hơn list
+- Dùng khi dữ liệu cố định
+
+### Dictionary (Từ điển)
+- Lưu cặp key-value
+- Truy cập nhanh qua key
+- Ví dụ: sinhvien = {"ten": "An", "tuoi": 18}
+
+### Set (Tập hợp)
+- Không chứa phần tử trùng
+- Không có thứ tự
+- Phép toán: hợp, giao, hiệu
+
+## HÀM
+
+### Định nghĩa hàm
+def ten_ham(tham_so):
+    # Thực hiện công việc
+    return ket_qua
+
+### Tham số
+- Tham số bắt buộc
+- Tham số mặc định
+- Tham số tùy chọn: *args, **kwargs
+
+### Phạm vi biến
+- Biến cục bộ: trong hàm
+- Biến toàn cục: ngoài hàm
+
+## THUẬT TOÁN
+
+### Tìm kiếm tuyến tính
+- Duyệt từng phần tử
+- Độ phức tạp: O(n)
+
+### Tìm kiếm nhị phân
+- Yêu cầu mảng đã sắp xếp
+- Chia đôi khoảng tìm kiếm
+- Độ phức tạp: O(log n)
+
+### Sắp xếp nổi bọt (Bubble Sort)
+- So sánh và đổi chỗ từng cặp kề nhau
+- Độ phức tạp: O(n²)
+
+### Sắp xếp chọn (Selection Sort)
+- Chọn phần tử nhỏ nhất đưa lên đầu
+- Độ phức tạp: O(n²)
+
+### Sắp xếp nhanh (Quick Sort)
+- Chia để trị
+- Độ phức tạp trung bình: O(n log n)
+
+## LẬP TRÌNH HƯỚNG ĐỐI TƯỢNG (OOP)
+
+### Class (Lớp)
+- Khuôn mẫu tạo đối tượng
+- Chứa thuộc tính và phương thức
+
+Ví dụ:
+class SinhVien:
+    def __init__(self, ten, tuoi):
+        self.ten = ten
+        self.tuoi = tuoi
+    
+    def hoc(self):
+        print(f"{self.ten} đang học")
+
+### Đối tượng (Object)
+- Thực thể của class
+- Ví dụ: sv1 = SinhVien("An", 18)
+
+### Tính chất OOP
+- Đóng gói:

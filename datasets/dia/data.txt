@@ -1,0 +1,82 @@
+# DỮ LIỆU MÔN ĐỊA LÝ
+
+## ĐỊA LÝ TỰ NHIÊN
+
+### Trái Đất
+- Hình dạng: hình cầu dẹt ở hai cực
+- Bán kính: 6371 km
+- Chu vi xích đạo: 40075 km
+- Diện tích: 510 triệu km²
+- Thành phần: vỏ, manti, lõi
+
+### Chuyển động Trái Đất
+- Tự quay quanh trục: 24 giờ (1 ngày)
+- Quay quanh Mặt Trời: 365.25 ngày (1 năm)
+- Kết quả: ngày đêm, bốn mùa
+
+### Kinh độ - Vĩ độ
+- Kinh độ: 0° - 180° Đông, 0° - 180° Tây
+- Vĩ độ: 0° - 90° Bắc, 0° - 90° Nam
+- Kinh tuyến gốc: Greenwich (0°)
+- Vĩ tuyến gốc: xích đạo (0°)
+
+### Múi giờ
+- Trái Đất chia 24 múi giờ
+- Mỗi múi cách nhau 15° kinh độ
+- Mỗi múi cách nhau 1 giờ
+
+### Bản đồ
+- Tỉ lệ bản đồ: tỉ lệ giữa khoảng cách trên bản đồ và thực tế
+- Chú giải: giải thích ký hiệu
+- Định hướng: Bắc ở trên, Nam dưới, Đông phải, Tây trái
+
+## KHÍ HẬU
+
+### Các vành đai khí hậu
+- Nhiệt đới: 0° - 23.5° (nóng quanh năm)
+- Ôn đới: 23.5° - 66.5° (bốn mùa rõ rệt)
+- Hàn đới: 66.5° - 90° (lạnh quanh năm)
+
+### Yếu tố khí hậu
+- Nhiệt độ: độ nóng lạnh của không khí
+- Lượng mưa: lượng nước mưa trong thời gian
+- Độ ẩm: hơi nước trong không khí
+- Áp suất: sức ép của không khí
+- Gió: không khí di chuyển
+
+### Khí hậu nhiệt đới
+- Khí hậu xích đạo: mưa nhiều quanh năm
+- Khí hậu gió mùa: mùa mưa và mùa khô
+- Khí hậu savana: cỏ cao, cây thưa
+
+### Khí hậu ôn đới
+- Ôn đới hải dương: mưa đều quanh năm
+- Ôn đới lục địa: chênh lệch nhiệt độ lớn
+- Địa Trung Hải: mùa hè khô nóng, mùa đông mưa
+
+## ĐỊA HÌNH
+
+### Núi
+- Độ cao trên 600m
+- Núi già: thấp, tròn, bào mòn
+- Núi trẻ: cao, dốc, nhọn
+- Dãy núi lớn: Himalaya, Andes, Alps
+
+### Đồng bằng
+- Vùng đất thấp, bằng phẳng
+- Thuận lợi nông nghiệp, dân cư
+- Đồng bằng sông: phù sa màu mỡ
+
+### Cao nguyên
+- Vùng đất cao, tương đối bằng phẳng
+- Ví dụ: Cao nguyên Tây Nguyên, Cao nguyên Tây Tạng
+
+### Đồi
+- Độ cao 200-600m
+- Thấp hơn núi, cao hơn đồng bằng
+
+## THỦY VĂN
+
+### Sông
+- Nước chảy tự nhiên
+- Nguồn: suối, băng tan, mư

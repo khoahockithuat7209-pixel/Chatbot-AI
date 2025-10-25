@@ -1,0 +1,139 @@
+# DỮ LIỆU MÔN HÓA HỌC
+
+## CẤU TẠO NGUYÊN TỬ
+
+### Cấu tạo nguyên tử
+- Hạt nhân: gồm proton (p) và nơtron (n)
+- Vỏ nguyên tử: gồm electron (e)
+- Số proton = số electron = số hiệu nguyên tử (Z)
+- Số khối (A) = số proton + số nơtron
+
+### Nguyên tố hóa học
+- Là tập hợp các nguyên tử có cùng số proton
+- Ký hiệu: X với Z là số hiệu, A là số khối
+
+### Đồng vị
+- Các nguyên tử có cùng số proton nhưng khác số nơtron
+- Cùng vị trí trong bảng tuần hoàn
+
+## BẢNG TUẦN HOÀN
+
+### Cấu trúc bảng tuần hoàn
+- 7 chu kỳ (hàng ngang)
+- 8 nhóm A và 8 nhóm B (cột dọc)
+
+### Quy luật biến đổi
+- Trong chu kỳ: tính kim loại giảm, phi kim tăng
+- Trong nhóm A: tính kim loại tăng, phi kim giảm
+
+## LIÊN KẾT HÓA HỌC
+
+### Liên kết ion
+- Giữa kim loại và phi kim
+- Cho - nhận electron
+- Tạo thành ion dương và ion âm
+
+### Liên kết cộng hóa trị
+- Giữa các phi kim
+- Dùng chung cặp electron
+- Phân loại: cộng hóa trị phân cực và không phân cực
+
+### Liên kết kim loại
+- Giữa các nguyên tử kim loại
+- Electron tự do chuyển động
+
+## PHẢN ỨNG HÓA HỌC
+
+### Phản ứng hóa hợp
+A + B → AB
+Ví dụ: 2H2 + O2 → 2H2O
+
+### Phản ứng phân hủy
+AB → A + B
+Ví dụ: 2KClO3 → 2KCl + 3O2
+
+### Phản ứng thế
+AB + C → AC + B
+Ví dụ: Zn + 2HCl → ZnCl2 + H2
+
+### Phản ứng trao đổi
+AB + CD → AD + CB
+Ví dụ: NaCl + AgNO3 → AgCl + NaNO3
+
+## TÍNH TOÁN HÓA HỌC
+
+### Khối lượng mol
+- M = m/n
+- M: khối lượng mol (g/mol)
+- m: khối lượng (g)
+- n: số mol (mol)
+
+### Thể tích mol khí
+- Ở điều kiện tiêu chuẩn (đktc): 1 mol khí = 22.4 lít
+- n = V/22.4
+
+### Nồng độ mol
+- CM = n/V
+- CM: nồng độ mol (mol/l)
+- n: số mol
+- V: thể tích dung dịch (lít)
+
+### Nồng độ phần trăm
+- C% = (mct/mdd) x 100%
+- mct: khối lượng chất tan
+- mdd: khối lượng dung dịch
+
+## HÓA VÔ CƠ
+
+### Oxit
+- Oxit axit: CO2, SO2, SO3, P2O5
+- Oxit bazơ: Na2O, CaO, MgO, Fe2O3
+- Phản ứng: oxit axit + nước → axit
+- Phản ứng: oxit bazơ + nước → bazơ
+
+### Axit
+- Axit mạnh: HCl, H2SO4, HNO3
+- Axit yếu: H2CO3, CH3COOH
+- Tính chất: làm quỳ tím hóa đỏ, tác dụng với kim loại, bazơ, muối
+
+### Bazơ
+- Bazơ tan: NaOH, KOH, Ca(OH)2, Ba(OH)2
+- Bazơ không tan: Cu(OH)2, Fe(OH)3, Al(OH)3
+- Tính chất: làm quỳ tím hóa xanh, tác dụng với axit, muối
+
+### Muối
+- Muối trung hòa: NaCl, K2SO4, CaCO3
+- Muối axit: NaHCO3, NaHSO4, NaH2PO4
+- Tính chất: tác dụng với axit, bazơ, muối
+
+## HÓA HỮU CƠ
+
+### Ankan (no, mạch hở)
+- Công thức chung: CnH2n+2
+- Ví dụ: CH4 (metan), C2H6 (etan), C3H8 (propan)
+- Phản ứng thế với halogen
+
+### Anken (một nối đôi)
+- Công thức chung: CnH2n
+- Ví dụ: C2H4 (etilen), C3H6 (propilen)
+- Phản ứng cộng với H2, Br2, HCl
+
+### Ankin (một nối ba)
+- Công thức chung: CnH2n-2
+- Ví dụ: C2H2 (axetilen), C3H4 (propin)
+- Phản ứng cộng
+
+### Benzen và dẫn xuất
+- Công thức: C6H6
+- Phản ứng thế với Br2, HNO3
+- Dẫn xuất: toluen (C6H5CH3)
+
+### Ancol
+- Công thức chung: R-OH
+- Ví dụ: CH3OH (metanol), C2H5OH (etanol)
+- Phản ứng với kim loại kiềm, axit
+
+### Axit cacboxylic
+- Công thức chung: R-COOH
+- Ví dụ: HCOOH (axit fomic), CH3COOH (axit axetic)
+- Tính chất axit yếu

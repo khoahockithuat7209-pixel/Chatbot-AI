@@ -1,0 +1,145 @@
+# DỮ LIỆU MÔN SINH HỌC
+
+## TẾ BÀO
+
+### Cấu tạo tế bào
+- Màng tế bào: bảo vệ, trao đổi chất
+- Chất tế bào: môi trường sống của các bào quan
+- Nhân tế bào: chứa ADN, điều khiển hoạt động
+
+### Các bào quan
+- Ti thể: sản xuất năng lượng ATP
+- Lục lạp: quang hợp (chỉ có ở thực vật)
+- Ribosome: tổng hợp protein
+- Bộ máy Golgi: vận chuyển, bài tiết
+- Lizoxom: tiêu hóa nội bào
+
+### Phân chia tế bào
+- Nguyên phân: tạo tế bào con giống tế bào mẹ
+- Giảm phân: tạo giao tử, giảm số NST một nửa
+
+## DI TRUYỀN HỌC
+
+### ADN - Axit deoxyribonucleic
+- Cấu trúc: chuỗi xoắn kép
+- 4 loại nucleotit: A, T, G, C
+- Nguyên tắc bổ sung: A-T, G-C
+- Chức năng: lưu trữ thông tin di truyền
+
+### ARN - Axit ribonucleic
+- Cấu trúc: chuỗi đơn
+- 4 loại nucleotit: A, U, G, C
+- Các loại: mARN, tARN, rARN
+- Chức năng: truyền thông tin, tổng hợp protein
+
+### Gen
+- Là đoạn ADN mang thông tin mã hóa protein
+- Gồm vùng mã hóa và vùng điều hòa
+- Quy định tính trạng của sinh vật
+
+### Nhiễm sắc thể (NST)
+- Là cấu trúc chứa ADN
+- NST thường (2n) và NST giới tính (n)
+- Bộ NST lưỡng bội: 2n
+- Bộ NST đơn bội: n (giao tử)
+
+## ĐỊNH LUẬT MENDEL
+
+### Định luật phân ly
+- F1: 100% trội
+- F2: 3 trội : 1 lặn
+- Kiểu gen: 1AA : 2Aa : 1aa
+
+### Định luật phân ly độc lập
+- F2: 9:3:3:1 (2 cặp tính trạng)
+- Các gen trên NST khác nhau phân ly độc lập
+
+### Gen trội - Gen lặn
+- Gen trội (A): biểu hiện khi có 1 hoặc 2 alen
+- Gen lặn (a): chỉ biểu hiện khi đồng hợp lặn (aa)
+
+## BIẾN DỊ
+
+### Biến dị tổ hợp
+- Do tổ hợp lại vật chất di truyền từ bố mẹ
+- Xuất hiện qua sinh sản hữu tính
+- Có thể di truyền được
+
+### Đột biến
+- Đột biến gen: thay đổi trong cấu trúc gen
+- Đột biến NST: thay đổi cấu trúc hoặc số lượng NST
+- Có thể có lợi hoặc có hại
+
+### Chọn giống
+- Chọn lọc tự nhiên: do môi trường
+- Chọn lọc nhân tạo: do con người
+- Lai giống: tạo giống mới
+
+## SINH THÁI HỌC
+
+### Quần thể
+- Tập hợp cá thể cùng loài sống trong khu vực
+- Mật độ quần thể
+- Tỉ lệ giới tính, độ tuổi
+
+### Quần xã
+- Tập hợp các quần thể sinh vật sống cùng khu vực
+- Quan hệ giữa các loài: cạnh tranh, hợp tác, kí sinh
+
+### Hệ sinh thái
+- Quần xã sinh vật + môi trường sống
+- Chuỗi thức ăn: sinh vật sản xuất → tiêu thụ → phân giải
+- Lưới thức ảnc: nhiều chuỗi thức ăn liên kết
+
+### Chu trình dinh dưỡng
+- Chu trình carbon (C)
+- Chu trình nitơ (N)
+- Chu trình nước (H2O)
+
+## SINH LÝ NGƯỜI
+
+### Hệ tuần hoàn
+- Tim: bơm máu
+- Mạch máu: động mạch, tĩnh mạch, mao mạch
+- Máu: hồng cầu, bạch cầu, tiểu cầu, huyết tương
+
+### Hệ hô hấp
+- Phổi: trao đổi khí O2 và CO2
+- Khí quản, phế quản, phế nang
+- Cơ hoành: điều khiển hô hấp
+
+### Hệ tiêu hóa
+- Miệng: nhai, nghiền thức ăn
+- Dạ dày: tiêu hóa protein
+- Ruột non: hấp thụ chất dinh dưỡng
+- Gan: tiết mật, giải độc
+
+### Hệ thần kinh
+- Thần kinh trung ương: não, tủy sống
+- Thần kinh ngoại vi: dây thần kinh
+- Phản xạ: đáp ứng nhanh với kích thích
+
+### Hệ nội tiết
+- Tuyến yên: hormone tăng trưởng
+- Tuyến giáp: hormone tăng chuyển hóa
+- Tuyến tụy: insulin điều hòa đường huyết
+- Tuyến sinh dục: hormone sinh dục
+
+## TIẾN HÓA
+
+### Học thuyết Darwin
+- Sinh vật sinh sản nhiều
+- Đấu tranh sinh tồn
+- Chọn lọc tự nhiên
+- Di truyền biến dị
+
+### Bằng chứng tiến hóa
+- Hóa thạch
+- So sánh giải phẫu
+- So sánh phôi
+- Sinh học phân tử
+
+### Nguồn gốc sự sống
+- Từ vô cơ đến hữu cơ đơn giản
+- Từ hữu cơ đơn giản đến phức tạp
+- Xuất hiện tế bào đầu tiên

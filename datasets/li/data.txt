@@ -1,0 +1,107 @@
+# DỮ LIỆU MÔN VẬT LÝ
+
+## CƠ HỌC
+
+### Chuyển động thẳng đều
+- Vận tốc: v = s/t
+- Quãng đường: s = v x t
+- Đặc điểm: vận tốc không đổi
+
+### Chuyển động thẳng biến đổi đều
+- Gia tốc: a = (v - v0)/t
+- Vận tốc: v = v0 + at
+- Quãng đường: s = v0t + (1/2)at²
+- Công thức liên hệ: v² - v0² = 2as
+
+### Rơi tự do
+- Gia tốc rơi tự do: g = 10 m/s² (gần đúng)
+- Vận tốc: v = gt
+- Quãng đường: h = (1/2)gt²
+
+### Ba định luật Newton
+1. Định luật I: Vật giữ nguyên trạng thái đứng yên hoặc chuyển động thẳng đều khi không chịu lực hoặc hợp lực bằng 0
+2. Định luật II: F = ma (Lực = khối lượng x gia tốc)
+3. Định luật III: Lực và phản lực (FA/B = -FB/A)
+
+### Công - Công suất - Năng lượng
+- Công: A = F x s x cos α
+- Công suất: P = A/t
+- Động năng: Wđ = (1/2)mv²
+- Thế năng trọng trường: Wt = mgh
+- Định luật bảo toàn cơ năng: Wđ + Wt = const
+
+## NHIỆT HỌC
+
+### Nhiệt lượng
+- Công thức: Q = mcΔt
+- Q: nhiệt lượng (J)
+- m: khối lượng (kg)
+- c: nhiệt dung riêng (J/kg.K)
+- Δt: độ biến thiên nhiệt độ (độ C hoặc K)
+
+### Phương trình cân bằng nhiệt
+Qthu = Qtỏa
+m1c1(t - t1) = m2c2(t2 - t)
+
+### Các định luật khí
+- Định luật Boyle-Mariotte: pV = const (nhiệt độ không đổi)
+- Định luật Charles: V/T = const (áp suất không đổi)
+- Định luật Gay-Lussac: p/T = const (thể tích không đổi)
+- Phương trình trạng thái: pV/T = const
+
+## ĐIỆN HỌC
+
+### Định luật Ohm
+- Đoạn mạch: I = U/R
+- Toàn mạch: I = E/(R + r)
+
+### Công suất điện
+- P = UI = I²R = U²/R
+- Điện năng: A = Pt = UIt
+
+### Định luật Jun-Lenxơ
+Q = I²Rt (nhiệt lượng tỏa ra trên dây dẫn)
+
+### Mắc nối tiếp
+- Rtđ = R1 + R2 + ... + Rn
+- I = I1 = I2 = ... = In
+- U = U1 + U2 + ... + Un
+
+### Mắc song song
+- 1/Rtđ = 1/R1 + 1/R2 + ... + 1/Rn
+- U = U1 = U2 = ... = Un
+- I = I1 + I2 + ... + In
+
+## QUANG HỌC
+
+### Định luật phản xạ ánh sáng
+- Góc tới bằng góc phản xạ: i = i'
+- Tia tới, tia phản xạ và pháp tuyến cùng nằm trong một mặt phẳng
+
+### Định luật khúc xạ ánh sáng
+- sin i / sin r = n21 (chiết suất tỉ đối)
+- n1 x sin i = n2 x sin r
+
+### Thấu kính hội tụ
+- Công thức: 1/f = 1/d + 1/d'
+- Số phóng đại: k = d'/d = h'/h
+
+### Thấu kính phân kỳ
+- Tiêu cự âm: f < 0
+- Cho ảnh ảo, nhỏ hơn vật
+
+## SÓNG - DAO ĐỘNG
+
+### Dao động điều hòa
+- Phương trình: x = A cos(ωt + φ)
+- Vận tốc: v = -Aω sin(ωt + φ)
+- Gia tốc: a = -Aω² cos(ωt + φ)
+
+### Con lắc đơn
+- Chu kỳ: T = 2π√(l/g)
+- Tần số: f = 1/T
+
+### Sóng cơ
+- Vận tốc sóng: v = λf
+- Chu kỳ: T = 1/f
+- Bước sóng: λ = vT
